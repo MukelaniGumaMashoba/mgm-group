@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   applicationName: "MGM Group",
   keywords: ["Technology", "MGM", "Group", "mgm group", "mukelani mashoba"],
   publisher: "MGM Group",
-  metadataBase: new URL("https://mgmgroup.netlify.app/"),
+  metadataBase: new URL("https://mgmsa.co.za"),
 };
 
 export default function RootLayout({
